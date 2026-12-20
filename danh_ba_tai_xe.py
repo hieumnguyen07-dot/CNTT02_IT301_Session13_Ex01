@@ -1,6 +1,5 @@
 """Danh bạ tài xế Xanh SM: tra tên tài xế theo mã, cài bằng bảng băm chaining."""
 
-
 class DriverTable:
     # Bảng băm chaining: mỗi ô là list các cặp [mã tài xế, tên tài xế].
     # Hàm băm theo đặc tả: h bắt đầu bằng 0, với từng ký tự ch: h = h * 31 + ord(ch);
