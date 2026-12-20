@@ -13,8 +13,8 @@ class DriverTable:
     def _index(self, code):
         h = 0
         for ch in code:
-            h = h + ord(ch)
-        return h % 8
+            h = h * 31 + ord(ch)
+        return h % self._capacity
 
     def put(self, code, name):
         bucket = self._buckets[self._index(code)]
